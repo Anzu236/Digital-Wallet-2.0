@@ -1,0 +1,105 @@
+/* ==========================
+   ESTILOS GENERALES
+========================== */
+
+body{
+    background-color: #f4f6f9;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ==========================
+   TARJETAS
+========================== */
+
+.card{
+    border: none;
+    border-radius: 15px;
+}
+
+.card:hover{
+    transform: translateY(-2px);
+    transition: 0.3s;
+}
+
+/* ==========================
+   TITULOS
+========================== */
+
+h2{
+    font-weight: bold;
+    color: #343a40;
+}
+
+/* ==========================
+   SALDO DISPONIBLE
+========================== */
+
+.alert-success{
+    border-radius: 12px;
+}
+
+#saldo{
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+/* ==========================
+   BOTONES
+========================== */
+
+.btn{
+    border-radius: 10px;
+    font-weight: 500;
+}
+
+.btn:hover{
+    transform: scale(1.02);
+    transition: 0.2s;
+}
+
+/* ==========================
+   INPUTS
+========================== */
+
+.form-control,
+.form-select{
+    border-radius: 10px;
+}
+
+/* ==========================
+   LISTA DE MOVIMIENTOS
+========================== */
+
+.list-group-item{
+    padding: 15px;
+    font-size: 1rem;
+}
+
+/* ==========================
+   LOGIN
+========================== */
+
+.card-login{
+    max-width: 400px;
+    margin: auto;
+    margin-top: 100px;
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media (max-width: 768px){
+
+    .container{
+        padding: 15px;
+    }
+
+    #saldo{
+        font-size: 1.5rem;
+    }
+
+    .btn{
+        font-size: 0.95rem;
+    }
+}
